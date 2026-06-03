@@ -47,7 +47,7 @@ if ($_POST) {
             <input type="password" name="password" placeholder="Contraseña" required><br>
             <button type="submit">Entrar</button>
         </form>
-        <p><small>Prueba:<br><b>admin</b> / Admin123<br><b>usuario</b> / Usuario123</small></p>
+        <p><small>Milton:<br><b>admin</b> / Admin123<br><b>usuario</b> / Usuario123</small></p>
     </div>
 </body>
 </html>
